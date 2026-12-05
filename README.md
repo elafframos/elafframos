@@ -63,7 +63,7 @@ Transformo problemas reais de negócio em sistemas eficientes, com Python, Djang
       <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
       <img src="https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
       <br><br>
-      <a href="URL_DA_DEMO_BARBERS"><b>Ver demo →</b></a>
+      <a href="https://barber-front-hazel.vercel.app/"><b>Ver demo →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>Lista de Vendas</h3>
