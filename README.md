@@ -45,7 +45,7 @@ Transformo problemas reais de negócio em sistemas eficientes, com Python, Djang
       <b>Backend</b> · API REST em Python, Django e Django REST Framework, com autenticação por Token<br>
       <b>Frontend</b> · SPA em React e Vite, responsiva e pensada para as operações do balcão
       <br><br>
-      <a href="URL_DA_DEMO_SORVESYSTEM"><b>Ver demo →</b></a>
+      <a href="https://sorvesystem-frontend.vercel.app"><b>Ver demo →</b></a>
     </td>
   </tr>
 </table>
